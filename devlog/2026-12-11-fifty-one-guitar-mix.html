@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fifty One 0.18.5: a guitar soundtrack and a new look for Royal Court // ALASTIS DEV</title>
+<meta name="description" content="I added three optional guitar tracks and a matching Royal Court table. Try the free Fifty One 0.18.5 desktop preview for Windows and Linux.">
+<meta name="author" content="Marek Banas / Alastis Dev">
+<meta name="keywords" content="Fifty One, rummy, offline card game, Windows, Linux, Android, Alastis Dev">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://alastis.dev/devlog/2026-12-11-fifty-one-guitar-mix.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Alastis Dev">
+<meta property="og:url" content="https://alastis.dev/devlog/2026-12-11-fifty-one-guitar-mix.html">
+<meta property="og:title" content="Fifty One 0.18.5: a guitar soundtrack and a new look for Royal Court">
+<meta property="og:description" content="I added three optional guitar tracks and a matching Royal Court table. Try the free Fifty One 0.18.5 desktop preview for Windows and Linux.">
+<meta property="og:image" content="https://alastis.dev/images/fifty-one/0185-royal-court-table.png">
+<meta property="article:published_time" content="2026-12-11">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://alastis.dev/devlog/2026-12-11-fifty-one-guitar-mix.html">
+<meta name="twitter:title" content="Fifty One 0.18.5: a guitar soundtrack and a new look for Royal Court">
+<meta name="twitter:description" content="I added three optional guitar tracks and a matching Royal Court table. Try the free Fifty One 0.18.5 desktop preview for Windows and Linux.">
+<meta name="twitter:image" content="https://alastis.dev/images/fifty-one/0185-royal-court-table.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&amp;family=Rajdhani:wght@400;600;700&amp;family=Share+Tech+Mono&amp;display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#080a0e; --bg2:#0d1117; --panel:#111820; --border:#1e2d3d;
+  --accent:#00d4ff; --accent2:#ff6b00; --accent3:#7fff00;
+  --text:#c8d6e5; --dim:#4a6278;
+  --mono:'Share Tech Mono',monospace; --display:'Orbitron',sans-serif; --body:'Rajdhani',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--text); font-family:var(--body);
+  font-size:18px; line-height:1.7; overflow-x:hidden;
+}
+body::before{
+  content:''; position:fixed; inset:0; z-index:0; pointer-events:none;
+  background-image:
+    linear-gradient(rgba(30,45,61,.25) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(30,45,61,.25) 1px,transparent 1px);
+  background-size:44px 44px;
+}
+body::after{
+  content:''; position:fixed; inset:0; z-index:1; pointer-events:none;
+  background:repeating-linear-gradient(180deg,transparent 0 2px,rgba(0,0,0,.16) 2px 4px);
+}
+.wrap{position:relative;z-index:2}
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:50;
+  background:rgba(8,10,14,.92);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--border);
+}
+.nav-in{
+  max-width:1100px;margin:0 auto;padding:14px 24px;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+}
+.brand{
+  font-family:var(--display);font-weight:900;letter-spacing:2px;
+  color:var(--accent);text-decoration:none;font-size:16px;white-space:nowrap;
+}
+.nav-links{display:flex;gap:20px;flex-wrap:wrap}
+.nav-links a{
+  font-family:var(--mono);font-size:13px;letter-spacing:1px;
+  color:var(--dim);text-decoration:none;transition:color .25s;
+}
+.nav-links a:hover{color:var(--accent)}
+main{max-width:820px;margin:0 auto;padding:120px 24px 80px}
+.back{
+  font-family:var(--mono);font-size:13px;color:var(--dim);
+  text-decoration:none;letter-spacing:1px;transition:color .25s;
+}
+.back:hover{color:var(--accent)}
+.post-meta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:28px 0 18px}
+.post-date{font-family:var(--mono);font-size:14px;color:var(--accent)}
+.post-tag{
+  font-family:var(--mono);font-size:11px;letter-spacing:1px;
+  color:var(--dim);border:1px solid var(--border);
+  padding:3px 9px;border-radius:3px;
+}
+h1{
+  font-family:var(--display);font-weight:900;font-size:clamp(28px,5vw,44px);
+  line-height:1.15;color:#fff;margin-bottom:22px;
+}
+.lead{
+  font-size:22px;color:var(--accent);border-left:3px solid var(--accent);
+  padding:12px 0 12px 20px;margin-bottom:36px;font-weight:600;
+}
+.post-hero{margin:0 0 44px}
+.post-hero img{
+  display:block;width:100%;height:auto;border:1px solid var(--border);
+  border-radius:4px;background:var(--panel);
+}
+.post-hero figcaption{
+  margin-top:8px;font-family:var(--mono);font-size:12px;
+  line-height:1.5;color:var(--dim);
+}
+h2{
+  font-family:var(--mono);font-size:15px;letter-spacing:2px;
+  color:var(--accent2);margin:52px 0 8px;text-transform:uppercase;
+}
+h2::after{content:'';display:block;height:1px;background:var(--border);margin-top:10px}
+p{margin-bottom:18px}
+strong{color:#fff}
+.note{
+  background:var(--bg2);border:1px solid var(--border);border-left:3px solid var(--accent3);
+  padding:16px 20px;margin:26px 0;font-size:17px;
+}
+.cta{
+  background:var(--panel);border:1px solid var(--border);border-left:3px solid var(--accent);
+  padding:20px;margin:32px 0;
+}
+.cta a{color:var(--accent);font-weight:700;text-decoration:none}
+.cta a:hover{text-decoration:underline}
+hr{border:0;height:1px;background:var(--border);margin:56px 0}
+footer{
+  border-top:1px solid var(--border);margin-top:60px;padding:32px 0 0;
+  font-family:var(--mono);font-size:13px;color:var(--dim);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;
+}
+footer a{color:var(--dim);text-decoration:none;transition:color .25s}
+footer a:hover{color:var(--accent)}
+@media (max-width:768px){
+  body{font-size:17px}
+  main{padding:104px 18px 60px}
+  .nav-links{gap:12px}
+  .nav-links a{font-size:11px}
+  .lead{font-size:19px}
+}
+@media (max-width:480px){
+  main{padding-top:190px}
+}
+.room-board img { max-width: 21rem; margin-inline: auto; }
+.room-board figcaption { text-align: center; }
+details.solution { margin: 1.25rem 0; padding: .75rem 1rem; border-left: 2px solid var(--accent3); background: var(--panel); }
+.solution summary { cursor: pointer; color: var(--text); }
+.solution p { margin: .6rem 0 0; }
+</style>
+<link rel="stylesheet" href="/studio.css">
+</head>
+
+<body>
+<div class="wrap">
+
+<nav class="studio-nav" aria-label="Main navigation">
+  <div class="studio-nav-inner">
+    <a class="studio-brand" href="/">ALASTIS <span>//</span> DEV</a>
+    <div class="studio-links">
+      <a href="/#games">Games</a>
+      <a href="/downloads/">Downloads</a>
+      <a href="/devlog/">Devlog</a>
+      <a href="/#about">About</a>
+      <a href="/#roadmap">Roadmap</a>
+      <a href="/#tools">Tools</a>
+      <a href="/privacy-policy.html">Privacy</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<a href="/devlog/" class="back">All devlogs</a><div class="post-meta"><span class="post-date">2026.12.11</span><span class="post-tag">FIFTY ONE</span><span class="post-tag">V0.18.5</span></div>
+<h1>Fifty One 0.18.5: a guitar soundtrack and a new look for Royal Court</h1>
+<p class="lead">The first music I put in Fifty One was too quiet to hear comfortably. Turning it up made it easier to hear, but it still wasn&#x27;t what I wanted to listen to through a long rummy match. I liked it a lot more once I tried guitar, bass and drums.</p>
+<h2>// Three tracks you can switch on</h2>
+<p><strong>Midnight Cut</strong> is an original track with a sustained electric guitar, a bass guitar and drums. <strong>Greensleeves</strong> and <strong>Jägerchor</strong> are my guitar arrangements of older tunes. In <strong>Effects</strong>, switch <strong>Music</strong> to <strong>On</strong> and pick one.</p>
+<figure class="post-hero"><a href="/images/fifty-one/0185-guitar-mix-effects.png"><img src="/images/fifty-one/0185-guitar-mix-effects.png" width="1280" height="800" alt="The Effects menu in Fifty One showing independent Sound and Music switches and three tracks named Midnight Cut, Greensleeves and Jägerchor." loading="lazy"></a><figcaption>Turn Music on in Effects. You can switch the card sounds on or off independently.</figcaption></figure>
+<p>The thing I got wrong at first was thinking a card game needed music all the time. Sometimes the only sound I want to hear is the next card hitting the table. Music is <strong>off by default</strong> and has its own switch, separate from the card sounds. The game remembers what you picked.</p>
+<h2>// A table to match the cards</h2>
+<p>Royal Court already had its illustrated deck. I gave it a navy-and-gold table and matching card back, then added a way to apply all three together in <strong>Appearance</strong>. You can also mix them with the other styles. It&#x27;s a change of scenery, not a change to the rules, and there&#x27;s nothing to buy in this preview.</p>
+<figure class="post-hero"><a href="/images/fifty-one/0185-royal-court-table.png"><img src="/images/fifty-one/0185-royal-court-table.png" width="1280" height="800" alt="Fifty One with the Royal Court set selected, showing the blue-and-gold table, illustrated court cards and matching card back." loading="lazy"></a><figcaption>Royal Court combines the illustrated deck, a navy-and-gold table and a matching card back.</figcaption></figure>
+<h2>// Try the desktop preview</h2>
+<p>The free <strong>0.18.5</strong> preview is available as a ZIP for <strong>Windows and Linux, both x86-64</strong>. Extract the whole ZIP, then open <code>FiftyOne.exe</code> on Windows or <code>Play.sh</code> on Linux. The game is offline and the current interface is in English.</p>
+<p>On Android, <strong>0.18.5 is in Google Play&#x27;s internal test only</strong>. The separate closed Alpha is still on <strong>0.16.2</strong>. There is no public Android download for 0.18.5.</p>
+<p>If you play a round with music on, tell me which track you kept and whether you could still hear the cards clearly. That&#x27;s the part I most want to get right.</p>
+<div class="cta"><a href="/downloads/#fifty-one">Get the Windows or Linux preview</a></div>
+  <footer>
+    <span>&copy; 2026 ALASTIS DEV</span>
+    <span>
+      <a href="/devlog/">ALL_POSTS</a> &nbsp;//&nbsp;
+      <a href="https://ko-fi.com/alastisdev">COFFEE</a> &nbsp;//&nbsp;
+      <a href="mailto:alastisdev@gmail.com">CONTACT</a>
+    </span>
+  </footer>
+</main>
+
+</div>
+
+<!-- Cloudflare Web Analytics -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js"
+  data-cf-beacon='{"token": "89175a06d0f34e2381dce81b8f9b504d"}'></script>
+</body>
+</html>
+
+
